@@ -1,0 +1,11 @@
+分为函数模板特化  类模板特化
+
+其中函数模板特化必须在定义里直接写好函数体，这是c++标准强制规定的
+template<temptype T>
+void ModelFunction(T );
+
+template<>
+void ModelFunction<int>(int){};
+
+template<>
+void ModelFunction<float>(float){};
