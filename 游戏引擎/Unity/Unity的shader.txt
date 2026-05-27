@@ -1,0 +1,6 @@
+Unity直接提供了各类的shader，有用于计算的computeShader、有用于直接着色的标准shader（也就是直接参与了渲染管线）
+我现在最熟悉的shader就是参与了渲染管线的两个：VertexShader 和 FragmentShader
+这两个shader的特性在此处不做赘述。
+
+他们和标准的图形渲染管线一样。受限于现在我的技术水平，不能够去copy标准光栅化渲染管线。（后续的目标）
+现在只做记录，因为我还没有接触过其他引擎提供的shader入口。不过感觉unity的shader入口优劣参半。

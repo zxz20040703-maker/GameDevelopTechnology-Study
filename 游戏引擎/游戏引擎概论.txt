@@ -1,0 +1,19 @@
+市场占有量大的几款游戏引擎：Unreal、Unity、Cocos、Godots
+特点各有不同。
+
+	Unreal：
+		Actor —component
+	Unity：
+		GameObject—Component
+	Cocos：
+		类似Unity
+	GOdots：
+		nodes—nodes
+
+
+封装了大量的基础api，能够让开发者很快上手。
+————————————————————————————————————————
+可以将开发上的技术分为两类，一类和游戏逻辑打交道，控制cpu完成一系列行为。另一类是和游戏里的图形打交道，完成各种效果
+可以笼统的说，分为脚本和shader。当然他们都只是程序，只是一个运行在cpu，另一个运行在GPU。
+
+我的梳理主要是在GPU相关的东西上，也就是shader方面。后续我将会持续地去学习不同引擎关于shader的异同。

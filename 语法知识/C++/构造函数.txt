@@ -1,0 +1,38 @@
+默认无参构造函数
+有参数构造函数
+拷贝构造函数
+移动构造函数
+
+所谓左值：有地址，可长期存在		不可用等号左右简单判断
+所谓右值，无地址，不能长期存在
+
+
+
+拷贝构造	ClassName(const ClassName&) = delete;
+拷贝赋值	ClassName& operator=(const ClassName&) = delete;
+
+移动构造	ClassName(ClassName&&) = delete;
+移动赋值	ClassName& operator=(ClassName&&) = delete;
+
+从整体形式的角度去理解：
+	拷贝构造发生在传参、返回值时。
+		Ta;
+		Tb = a;
+		当拷贝构造被删除时，传参、返回值就会编译报错
+
+	拷贝赋值是操作，operator=是函数名，也是运算符重载，等号右边就是ClassName&&的值。
+		Ta ,b;
+		a = b;
+		当拷贝赋值操作被删除时，就不能通过现有的类型实例来传递数据
+
+
+	移动构造：
+			T a;
+			T b = std::move(a);
+		所谓移动是指将右值的数据指针移动到左值对应指针变量中去。
+		发生在从右值构造新对象时
+
+	移动赋值：
+			T a,b;
+			a = b;
+		发生在两个已有对象之间
